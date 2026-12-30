@@ -1,4 +1,3 @@
-
 name: Deploy Mi Conta Brenda to GitHub Pages
 
 on:
@@ -39,8 +38,6 @@ jobs:
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
 
       - name: Upload build
         uses: actions/upload-pages-artifact@v3
